@@ -1,83 +1,37 @@
-# Asier Caballero Rodríguez
+# Asier Caballero
 
-**Senior DevOps Engineer & Cloud Architect** · Consultor independiente (autónomo) · Málaga, España
+**Cloud, DevOps & Solutions Architect · Independent technology consultant**
 
-Azure, observabilidad y producto digital. Entrega en producción, con handover. El equipo opera sin mí.
+I help teams build cloud platforms, automate delivery and improve reliability and security. Professional experience since 2015, from systems administration to cloud architecture and technical leadership.
 
-**[Web](https://asiercaballero.vercel.app)** · **[Reservar una llamada](https://calendly.com/asier-caballero)** · [asier.caballero1@gmail.com](mailto:asier.caballero1@gmail.com) · +34 671 383 886 · [CV (MAC)](https://github.com/AsierCaballero/cv_json)
+[Website (EN)](https://www.asiercaballero.es/en/) · [Web (ES)](https://www.asiercaballero.es/) · [LinkedIn](https://www.linkedin.com/in/asier-caballero/) · [Book a call](https://calendly.com/asier-caballero)
 
-Disponible para engagements (proyecto cerrado o retainer part-time).
+## How I can help
 
----
+- **Cloud architecture:** Azure, AWS and GCP, infrastructure as code, landing zones and Kubernetes.
+- **DevOps & GitOps:** delivery pipelines, reusable automation, Argo CD and platform engineering.
+- **Observability & SRE:** metrics, logs, alerts, operational documentation and reliability practices.
+- **Security & product:** WAF, hardening, technical consulting, application development and automation.
 
-## Qué resuelvo
+## Selected open-source portfolio
 
-| Servicio | Resultado típico |
+Reference projects, not client systems. See each repository for setup instructions and limitations.
+
+| Project | What it demonstrates |
 | --- | --- |
-| **Cloud Azure & AWS** | Landing zones CAF, AKS/EKS, Terraform, Policy, DR y gobierno de coste |
-| **Observabilidad & SRE** | Prometheus / Grafana / Loki, MTTR medible, SLI/SLO y runbooks |
-| **CI/CD & GitOps** | Azure DevOps / GitLab / Actions, Argo CD, releases auditables |
-| **Producto y seguridad** | SaaS / e-commerce (Next.js), ISO 27001, GDPR, auditorías con remediación |
+| [terraform-module-azure-aks](https://github.com/AsierCaballero/terraform-module-azure-aks) | AKS infrastructure as code, private clusters, workload identity and policies. |
+| [idp-platform](https://github.com/AsierCaballero/idp-platform) | Self-service platform engineering, repositories, namespaces and GitOps; demo adapters included. |
+| [opa-policies](https://github.com/AsierCaballero/opa-policies) | Policy-as-code validation for Kubernetes, Terraform, Docker and GitHub Actions. |
+| [sre-observability-platform](https://github.com/AsierCaballero/sre-observability-platform) | Observability reference stack with Prometheus, Grafana, Loki and Jaeger. |
 
-### Impacto (selección)
+## Selected technologies
 
-- **8 h → 2 h** tiempo de despliegue  
-- **4 h → 45 min** MTTR en producción  
-- **200+** servidores migrados a cloud con zero downtime  
-- **97,6%** conformidad en auditoría cloud  
-- **99,95%** SLA sostenido en Kubernetes  
+Azure · AWS · GCP · Terraform · Kubernetes · GitHub Enterprise · Azure DevOps · GitLab CI · Jenkins · Argo CD · Helm · Prometheus · Grafana · Loki · OpenTelemetry · Python · Go · Rust · JavaScript · Bash · PowerShell
 
----
+## Español
 
-## Trabajo seleccionado
+Arquitecto Cloud, DevOps y Soluciones; consultor tecnológico independiente y fundador de la marca ACR Solutions. Experiencia profesional desde 2015, combinando sistemas, automatización, liderazgo técnico, arquitectura y desarrollo.
 
-| Cliente | Rol | Qué aporté |
-| --- | --- | --- |
-| **VGED / Volkswagen Group España** | Principal Cloud Architect | Azure desde cero (CAF), **25+** módulos Terraform, AKS + Velero, auditoría **97,6%** conformidad |
-| **Cipher / Prosegur** | Senior DevOps — XDR | Jenkins → Azure DevOps, **37** microservicios, **222** manifiestos Argo CD, zero downtime |
-| **Movildata** | Senior DevOps | Observabilidad Grafana/Loki/Prometheus (**25+** apps), Terraform, GitLab CI · AWS |
-| **Cajamar · vía Accenture** | Cloud DevOps | Módulos Terraform de landing zones Azure para sector financiero |
-| **The Sampling Solutions** | Senior Automation | Pipeline GDPR en GCP: iStrays, n8n, Cloud Run, Secret Manager |
-| **Claxo** | Lead Developer — SaaS B2B | Inventario para concesionarios: Next.js, TypeScript, Stripe, analytics |
+Ayudo a equipos a diseñar plataformas cloud, modernizar CI/CD, mejorar la observabilidad y seguridad y desarrollar soluciones adaptadas al negocio. Trabajo en remoto desde España, por proyecto o colaboración recurrente, con documentación y transferencia de conocimiento.
 
-Más detalle (reto / enfoque / resultado): [asiercaballero.vercel.app](https://asiercaballero.vercel.app)
-
----
-
-## Portfolio técnico (pins)
-
-Repos seleccionados para demostrar cómo trabajo en engagements reales — no demos ornamentales.
-
-| Repo | Para quién | Señal |
-| --- | --- | --- |
-| [**terraform-module-azure-aks**](https://github.com/AsierCaballero/terraform-module-azure-aks) | Empresas que levantan AKS en prod | Módulo AKS (privado, OIDC, Defender, Policy) |
-| [**idp-platform**](https://github.com/AsierCaballero/idp-platform) | Orgs que quieren self-service + GitOps | IDP: repos, CI, namespaces, ArgoCD |
-| [**opa-policies**](https://github.com/AsierCaballero/opa-policies) | Equipos que necesitan compliance en CI | Policy-as-code (K8s, Terraform, Docker, Actions) |
-| [**sre-observability-platform**](https://github.com/AsierCaballero/sre-observability-platform) | Equipos que miden MTTR / SLI en prod | Stack observabilidad (Prometheus, Grafana, Loki, Jaeger) |
-
----
-
-## Stack
-
-`Azure` `AWS` `Terraform` `Kubernetes` `AKS` `EKS` `Argo CD` `Helm`  
-`Azure DevOps` `GitLab CI` `GitHub Actions` `Prometheus` `Grafana` `Loki`  
-`OpenTelemetry` `OPA` `ISO 27001` `GDPR` `Next.js` `TypeScript`
-
----
-
-## Cómo trabajamos
-
-1. **Discovery** (30–45 min) — contexto, riesgo, quick wins → [Calendly](https://calendly.com/asier-caballero)  
-2. **Propuesta** — alcance, entregables, criterios de éxito  
-3. **Ejecución + handover** — IaC, pipelines, docs; el equipo opera sin mí  
-
-Modelo habitual: proyectos cerrados o retainer part-time.
-
----
-
-<p align="center">
-  <em>EN:</em> Independent Senior DevOps & Cloud Architect. Azure · AWS · Kubernetes · Observability · Product.
-  Open to new engagements —
-  <a href="https://asiercaballero.vercel.app">website</a> ·
-  <a href="https://calendly.com/asier-caballero">book a call</a>.
-</p>
+[Conoce mis servicios y experiencia](https://www.asiercaballero.es/) · [Reserva una llamada](https://calendly.com/asier-caballero)
